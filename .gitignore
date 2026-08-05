@@ -1,0 +1,8 @@
+# Python artifacts & local caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
